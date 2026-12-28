@@ -1,5 +1,5 @@
 # 基础镜像为 universe-devel-cuda-jazzy，固定版本并按需更新
-ARG BASE_IMAGE=ghcr.io/autowarefoundation/autoware:universe-devel-cuda-jazzy-20261223
+ARG BASE_IMAGE=ghcr.io/autowarefoundation/autoware:universe-devel-cuda-jazzy-2.0.0
 FROM ${BASE_IMAGE}
 
 # 将后续 Dockerfile 指令的执行用户切换为 root
